@@ -1,0 +1,2 @@
+Agentic SDLC Stage 0 admission probe.
+Non-production; no source, secrets, or internal evidence.
